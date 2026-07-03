@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanCity Report</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>♻️ CleanCity</h1>
+    <p>Report Garbage & Earn Rewards</p>
+
+    <form id="reportForm">
+
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Type of Garbage</label>
+        <select id="garbageType" required>
+            <option value="">Select</option>
+            <option>Plastic</option>
+            <option>Paper</option>
+            <option>Glass</option>
+            <option>Metal</option>
+            <option>Food Waste</option>
+            <option>E-Waste</option>
+            <option>Mixed</option>
+        </select>
+
+        <label>Estimated Amount</label>
+        <select id="amount" required>
+            <option value="">Select</option>
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+        </select>
+
+        <label>Description</label>
+        <textarea id="description" rows="4"
+        placeholder="Describe the garbage..."></textarea>
+
+        <label>Take/Upload Photo</label>
+        <input type="file" id="photo" accept="image/*" capture="environment" required>
+
+        <button type="button" id="locationBtn">
+            📍 Get My Location
+        </button>
+
+        <p id="locationText">Location not selected.</p>
+
+        <button type="submit">
+            Submit Report
+        </button>
+
+    </form>
+
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="../firebase.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
